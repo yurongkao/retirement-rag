@@ -1,0 +1,77 @@
+[
+  {
+    "question": "What is the minimum hardship withdrawal amount?",
+    "ground_truth_answer": "The minimum hardship withdrawal amount is $500.",
+    "relevant_document": "Spd"
+  },
+  {
+    "question": "How many loans can a participant have outstanding at one time?",
+    "ground_truth_answer": "A participant may only have 1 loan outstanding at any given time.",
+    "relevant_document": "Spd"
+  },
+  {
+    "question": "What is the minimum loan amount?",
+    "ground_truth_answer": "The minimum loan amount is $1,000.",
+    "relevant_document": "Spd"
+  },
+  {
+    "question": "At what age can a participant make withdrawals without early withdrawal penalty?",
+    "ground_truth_answer": "A participant may make withdrawals without the early withdrawal penalty at age 59½.",
+    "relevant_document": "Spd"
+  },
+  {
+    "question": "How many years of service are required to be fully vested in employer matching contributions?",
+    "ground_truth_answer": "3 years of service are required to be 100% vested in employer matching contributions.",
+    "relevant_document": "Spd"
+  },
+  {
+    "question": "What percentage of eligible compensation is automatically enrolled as a deferral contribution?",
+    "ground_truth_answer": "3% of eligible compensation is automatically enrolled as a deferral contribution.",
+    "relevant_document": "Spd"
+  },
+  {
+    "question": "What is the maximum employee deferral contribution limit for 2021?",
+    "ground_truth_answer": "The maximum employee deferral contribution limit for 2021 is $19,500.",
+    "relevant_document": "Spd"
+  },
+  {
+    "question": "What is the catch-up contribution limit for participants age 50 and over in 2021?",
+    "ground_truth_answer": "The catch-up contribution limit for participants age 50 and over in 2021 is $6,500.",
+    "relevant_document": "Spd"
+  },
+  {
+    "question": "What happens to a participant's account balance if they die while employed?",
+    "ground_truth_answer": "If a participant dies while employed, their account balance automatically becomes 100% vested.",
+    "relevant_document": "Spd"
+  },
+  {
+    "question": "What is the normal retirement age under the AHS plan?",
+    "ground_truth_answer": "The normal retirement age under the AHS Retirement Partnership 401(k) Plan is 65.",
+    "relevant_document": "Spd"
+  },
+  {
+    "question": "What is the RMD age for participants who turned 70½ on or after January 1 2020?",
+    "ground_truth_answer": "The Required Minimum Distribution age for participants who turned 70½ on or after January 1, 2020 is 72.",
+    "relevant_document": "Spd"
+  },
+  {
+    "question": "What is the early withdrawal penalty tax rate for distributions before age 59½?",
+    "ground_truth_answer": "The early withdrawal penalty tax rate for distributions before age 59½ is 10%.",
+    "relevant_document": "Spd"
+  },
+  {
+    "question": "What is the federal income tax withholding rate on non-rolled-over taxable distributions?",
+    "ground_truth_answer": "The federal income tax withholding rate on non-rolled-over taxable distributions is 20%.",
+    "relevant_document": "Spd"
+  },
+  {
+    "question": "Within how many days must an indirect rollover be completed to avoid taxation?",
+    "ground_truth_answer": "An indirect rollover must be completed within 60 days to avoid taxation.",
+    "relevant_document": "Spd"
+  },
+  {
+    "question": "What is the maximum total annual contribution limit under federal law for 2021?",
+    "ground_truth_answer": "The maximum total annual contribution limit for 2021 is the lesser of $58,000 or 100% of annual compensation.",
+    "relevant_document": "Spd"
+  }
+]
